@@ -66,9 +66,3 @@
 1. **Layered abstraction**: each layer only needs to know the interface of the layer below it, which is what makes building complex systems possible.
 2. **Translation and execution**: from a high-level language down to logic gates is a chain of translations, ending in circuits that execute.
 3. **Nothing is magic**: a computer is just a compiler, OS, VM, CPU, and gates stacked layer by layer.
-4. *(Add your own takeaways, assignments, and project experience here)*
-
-## References
-
-- Course notes and assignments (add links)
-- Related project repos (add links)
